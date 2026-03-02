@@ -1,0 +1,138 @@
+body{
+  background-color: #010163;
+  color: white;
+}
+
+.topRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+
+.playerCard{
+  height: 350px;
+  width: 335px;
+  border: 3px solid white;
+  text-align: left;
+  border-radius: 5%;
+  transition: transform 0.2s ease;
+
+}
+
+.clubLogoWrapper{
+  display: flex;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.15s ease;
+}
+.clubLogoWrapper:hover{
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+.clubLogo{
+  background-color: #010163;
+  text-align: center;
+  width: 750px;
+  border-radius: 5%;
+  height:300px;
+  border:3px solid white;
+
+}
+
+.leagueTable {
+  background-color: #010163;
+  width: 750px;
+  height: 350px;
+  border-radius: 5%;
+  border: 3px solid white;
+  margin: 20px auto;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.15s ease;
+}
+.leagueTable:hover{
+  transform: scale(1.05);
+}
+
+.leftColumn{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.topsScorersTile{
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  border: 3px solid white;
+  border-radius: 10px;
+  height: 350px;
+  width: 350px;
+}
+
+
+
+.page {
+  padding: 24px;
+}
+
+
+.dashGrid {
+  display: grid;
+  grid-template-columns: 380px 750px 380px;
+  grid-template-rows: auto auto;
+  gap: 20px;
+  align-items: start;
+}
+
+.sideTile {
+  background-color: #010163;
+  border: 3px solid white;
+  border-radius: 5%;
+  height: 350px;
+  padding: 12px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.15s ease;
+
+}
+
+.sideTile:hover {
+  background-color: white;
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+
+}
+
+.playerCardTile {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.15s ease;
+}
+
+.playerCardTile:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+.playersHeader {
+  margin-bottom: 16px;
+}
+
+.playersGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+
+.playerCard:hover {
+  transform: scale(1.02);
+}
+
+
+
